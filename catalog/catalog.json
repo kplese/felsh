@@ -28,11 +28,6 @@
    "image": "https://kplese.github.io/felsh/catalog/expedition.webp"
   },
   {
-   "package": "com.felsh.wf.circuit",
-   "name": "Tachymeter",
-   "image": "https://kplese.github.io/felsh/catalog/circuit.webp"
-  },
-  {
    "package": "com.felsh.wf.flask",
    "name": "Flask",
    "image": "https://kplese.github.io/felsh/catalog/flask.webp"
@@ -206,6 +201,11 @@
    "package": "com.felsh.wf.facet",
    "name": "GBY0003",
    "image": "https://kplese.github.io/felsh/catalog/facet.webp"
+  },
+  {
+   "package": "com.felsh.wf.circuit",
+   "name": "Tachymeter",
+   "image": "https://kplese.github.io/felsh/catalog/circuit.webp"
   }
  ]
 }
