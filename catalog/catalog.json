@@ -3,6 +3,36 @@
  "events": "https://felsh-events.felsh-watches.workers.dev/e",
  "faces": [
   {
+   "package": "com.felsh.wf.cosylights",
+   "name": "Cozy Christmas Lights",
+   "image": "https://kplese.github.io/felsh/catalog/cosylights.webp"
+  },
+  {
+   "package": "com.felsh.wf.nativitysweater",
+   "name": "Christmas Sweater",
+   "image": "https://kplese.github.io/felsh/catalog/nativitysweater.webp"
+  },
+  {
+   "package": "com.felsh.wf.uglysweater",
+   "name": "Ugly Sweater",
+   "image": "https://kplese.github.io/felsh/catalog/uglysweater.webp"
+  },
+  {
+   "package": "com.felsh.wf.candycanechristmas",
+   "name": "Candy Cane Christmas",
+   "image": "https://kplese.github.io/felsh/catalog/candycanechristmas.webp"
+  },
+  {
+   "package": "com.felsh.wf.expedition",
+   "name": "Expedition",
+   "image": "https://kplese.github.io/felsh/catalog/expedition.webp"
+  },
+  {
+   "package": "com.felsh.wf.circuit",
+   "name": "Tachymeter",
+   "image": "https://kplese.github.io/felsh/catalog/circuit.webp"
+  },
+  {
    "package": "com.felsh.wf.flask",
    "name": "Flask",
    "image": "https://kplese.github.io/felsh/catalog/flask.webp"
@@ -33,11 +63,6 @@
    "image": "https://kplese.github.io/felsh/catalog/ridgeline.webp"
   },
   {
-   "package": "com.felsh.wf.uglysweater",
-   "name": "Ugly Sweater",
-   "image": "https://kplese.github.io/felsh/catalog/uglysweater.webp"
-  },
-  {
    "package": "com.felsh.wf.sunsetstripes",
    "name": "Sunset Stripes",
    "image": "https://kplese.github.io/felsh/catalog/sunsetstripes.webp"
@@ -46,11 +71,6 @@
    "package": "com.felsh.wf.mixtape",
    "name": "Mixtape",
    "image": "https://kplese.github.io/felsh/catalog/mixtape.webp"
-  },
-  {
-   "package": "com.felsh.wf.expedition",
-   "name": "Expedition",
-   "image": "https://kplese.github.io/felsh/catalog/expedition.webp"
   },
   {
    "package": "com.felsh.wf.pitwall",
@@ -108,11 +128,6 @@
    "image": "https://kplese.github.io/felsh/catalog/brassatelier.webp"
   },
   {
-   "package": "com.felsh.wf.candycanechristmas",
-   "name": "Candy Cane Christmas",
-   "image": "https://kplese.github.io/felsh/catalog/candycanechristmas.webp"
-  },
-  {
    "package": "com.felsh.wf.chrono",
    "name": "Apex Chrono",
    "image": "https://kplese.github.io/felsh/catalog/chrono.webp"
@@ -121,11 +136,6 @@
    "package": "com.felsh.wf.coralreef",
    "name": "Coral Reef",
    "image": "https://kplese.github.io/felsh/catalog/coralreef.webp"
-  },
-  {
-   "package": "com.felsh.wf.cosylights",
-   "name": "Cozy Christmas Lights",
-   "image": "https://kplese.github.io/felsh/catalog/cosylights.webp"
   },
   {
    "package": "com.felsh.wf.diver",
@@ -141,11 +151,6 @@
    "package": "com.felsh.wf.lunar",
    "name": "Lunar",
    "image": "https://kplese.github.io/felsh/catalog/lunar.webp"
-  },
-  {
-   "package": "com.felsh.wf.nativitysweater",
-   "name": "Christmas Sweater",
-   "image": "https://kplese.github.io/felsh/catalog/nativitysweater.webp"
   },
   {
    "package": "com.felsh.wf.nightowl",
@@ -186,6 +191,16 @@
    "package": "com.felsh.wf.bulwark",
    "name": "Bulwark",
    "image": "https://kplese.github.io/felsh/catalog/bulwark.webp"
+  },
+  {
+   "package": "com.felsh.wf.gby0001",
+   "name": "GBY0001",
+   "image": "https://kplese.github.io/felsh/catalog/gby0001.webp"
+  },
+  {
+   "package": "com.felsh.wf.gby0002",
+   "name": "GBY0002",
+   "image": "https://kplese.github.io/felsh/catalog/gby0002.webp"
   }
  ]
 }
