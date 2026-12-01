@@ -206,6 +206,16 @@
    "package": "com.felsh.wf.circuit",
    "name": "Tachymeter",
    "image": "https://kplese.github.io/felsh/catalog/circuit.webp"
+  },
+  {
+   "package": "com.felsh.wf.torque",
+   "name": "GBY0006",
+   "image": "https://kplese.github.io/felsh/catalog/torque.webp"
+  },
+  {
+   "package": "com.felsh.wf.squadron",
+   "name": "GBY0004",
+   "image": "https://kplese.github.io/felsh/catalog/squadron.webp"
   }
  ]
 }
