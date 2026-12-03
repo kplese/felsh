@@ -216,6 +216,11 @@
    "package": "com.felsh.wf.squadron",
    "name": "GBY0004",
    "image": "https://kplese.github.io/felsh/catalog/squadron.webp"
+  },
+  {
+   "package": "com.felsh.wf.gby0008",
+   "name": "GBY0008",
+   "image": "https://kplese.github.io/felsh/catalog/gby0008.webp"
   }
  ]
 }
