@@ -28,6 +28,16 @@
    "image": "https://kplese.github.io/felsh/catalog/expedition.webp"
   },
   {
+   "package": "com.felsh.wf.gby0009",
+   "name": "GBY0009",
+   "image": "https://kplese.github.io/felsh/catalog/gby0009.webp"
+  },
+  {
+   "package": "com.felsh.wf.gby0010",
+   "name": "GBY0010",
+   "image": "https://kplese.github.io/felsh/catalog/gby0010.webp"
+  },
+  {
    "package": "com.felsh.wf.flask",
    "name": "Flask",
    "image": "https://kplese.github.io/felsh/catalog/flask.webp"
