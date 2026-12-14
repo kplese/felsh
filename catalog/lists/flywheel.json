@@ -231,6 +231,16 @@
    "package": "com.felsh.wf.gby0008",
    "name": "GBY0008",
    "image": "https://kplese.github.io/felsh/catalog/gby0008.webp"
+  },
+  {
+   "package": "com.felsh.wf.gby0014",
+   "name": "GBY0014",
+   "image": "https://kplese.github.io/felsh/catalog/gby0014.webp"
+  },
+  {
+   "package": "com.felsh.wf.gby0015",
+   "name": "GBY0015",
+   "image": "https://kplese.github.io/felsh/catalog/gby0015.webp"
   }
  ]
 }
