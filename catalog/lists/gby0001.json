@@ -3,29 +3,44 @@
  "events": "https://felsh-events.felsh-watches.workers.dev/e",
  "faces": [
   {
-   "package": "com.felsh.wf.cosylights",
-   "name": "Cozy Christmas Lights",
-   "image": "https://kplese.github.io/felsh/catalog/cosylights.webp"
+   "package": "com.felsh.wf.bulwark",
+   "name": "Bulwark",
+   "image": "https://kplese.github.io/felsh/catalog/bulwark.webp"
   },
   {
-   "package": "com.felsh.wf.nativitysweater",
-   "name": "Christmas Sweater",
-   "image": "https://kplese.github.io/felsh/catalog/nativitysweater.webp"
+   "package": "com.felsh.wf.recon",
+   "name": "Recon",
+   "image": "https://kplese.github.io/felsh/catalog/recon.webp"
   },
   {
-   "package": "com.felsh.wf.uglysweater",
-   "name": "Ugly Sweater",
-   "image": "https://kplese.github.io/felsh/catalog/uglysweater.webp"
+   "package": "com.felsh.wf.squadron",
+   "name": "GBY0004",
+   "image": "https://kplese.github.io/felsh/catalog/squadron.webp"
   },
   {
-   "package": "com.felsh.wf.candycanechristmas",
-   "name": "Candy Cane Christmas",
-   "image": "https://kplese.github.io/felsh/catalog/candycanechristmas.webp"
+   "package": "com.felsh.wf.facet",
+   "name": "GBY0003",
+   "image": "https://kplese.github.io/felsh/catalog/facet.webp"
   },
   {
    "package": "com.felsh.wf.expedition",
    "name": "Expedition",
    "image": "https://kplese.github.io/felsh/catalog/expedition.webp"
+  },
+  {
+   "package": "com.felsh.wf.gby0016",
+   "name": "GBY0016",
+   "image": "https://kplese.github.io/felsh/catalog/gby0016.webp"
+  },
+  {
+   "package": "com.felsh.wf.gby0015",
+   "name": "GBY0015",
+   "image": "https://kplese.github.io/felsh/catalog/gby0015.webp"
+  },
+  {
+   "package": "com.felsh.wf.gby0014",
+   "name": "GBY0014",
+   "image": "https://kplese.github.io/felsh/catalog/gby0014.webp"
   },
   {
    "package": "com.felsh.wf.gby0009",
@@ -41,11 +56,6 @@
    "package": "com.felsh.wf.flask",
    "name": "Flask",
    "image": "https://kplese.github.io/felsh/catalog/flask.webp"
-  },
-  {
-   "package": "com.felsh.wf.recon",
-   "name": "Recon",
-   "image": "https://kplese.github.io/felsh/catalog/recon.webp"
   },
   {
    "package": "com.felsh.wf.flywheel",
@@ -193,11 +203,6 @@
    "image": "https://kplese.github.io/felsh/catalog/vent.webp"
   },
   {
-   "package": "com.felsh.wf.bulwark",
-   "name": "Bulwark",
-   "image": "https://kplese.github.io/felsh/catalog/bulwark.webp"
-  },
-  {
    "package": "com.felsh.wf.gby0001",
    "name": "GBY0001",
    "image": "https://kplese.github.io/felsh/catalog/gby0001.webp"
@@ -206,11 +211,6 @@
    "package": "com.felsh.wf.gby0002",
    "name": "GBY0002",
    "image": "https://kplese.github.io/felsh/catalog/gby0002.webp"
-  },
-  {
-   "package": "com.felsh.wf.facet",
-   "name": "GBY0003",
-   "image": "https://kplese.github.io/felsh/catalog/facet.webp"
   },
   {
    "package": "com.felsh.wf.circuit",
@@ -223,24 +223,29 @@
    "image": "https://kplese.github.io/felsh/catalog/torque.webp"
   },
   {
-   "package": "com.felsh.wf.squadron",
-   "name": "GBY0004",
-   "image": "https://kplese.github.io/felsh/catalog/squadron.webp"
-  },
-  {
    "package": "com.felsh.wf.gby0008",
    "name": "GBY0008",
    "image": "https://kplese.github.io/felsh/catalog/gby0008.webp"
   },
   {
-   "package": "com.felsh.wf.gby0014",
-   "name": "GBY0014",
-   "image": "https://kplese.github.io/felsh/catalog/gby0014.webp"
+   "package": "com.felsh.wf.cosylights",
+   "name": "Cozy Christmas Lights",
+   "image": "https://kplese.github.io/felsh/catalog/cosylights.webp"
   },
   {
-   "package": "com.felsh.wf.gby0015",
-   "name": "GBY0015",
-   "image": "https://kplese.github.io/felsh/catalog/gby0015.webp"
+   "package": "com.felsh.wf.nativitysweater",
+   "name": "Christmas Sweater",
+   "image": "https://kplese.github.io/felsh/catalog/nativitysweater.webp"
+  },
+  {
+   "package": "com.felsh.wf.uglysweater",
+   "name": "Ugly Sweater",
+   "image": "https://kplese.github.io/felsh/catalog/uglysweater.webp"
+  },
+  {
+   "package": "com.felsh.wf.candycanechristmas",
+   "name": "Candy Cane Christmas",
+   "image": "https://kplese.github.io/felsh/catalog/candycanechristmas.webp"
   }
  ]
 }

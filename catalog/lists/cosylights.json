@@ -43,14 +43,24 @@
    "image": "https://kplese.github.io/felsh/catalog/sunsetstripes.webp"
   },
   {
-   "package": "com.felsh.wf.cosylights",
-   "name": "Cozy Christmas Lights",
-   "image": "https://kplese.github.io/felsh/catalog/cosylights.webp"
-  },
-  {
    "package": "com.felsh.wf.expedition",
    "name": "Expedition",
    "image": "https://kplese.github.io/felsh/catalog/expedition.webp"
+  },
+  {
+   "package": "com.felsh.wf.gby0016",
+   "name": "GBY0016",
+   "image": "https://kplese.github.io/felsh/catalog/gby0016.webp"
+  },
+  {
+   "package": "com.felsh.wf.gby0015",
+   "name": "GBY0015",
+   "image": "https://kplese.github.io/felsh/catalog/gby0015.webp"
+  },
+  {
+   "package": "com.felsh.wf.gby0014",
+   "name": "GBY0014",
+   "image": "https://kplese.github.io/felsh/catalog/gby0014.webp"
   },
   {
    "package": "com.felsh.wf.gby0010",
@@ -233,14 +243,9 @@
    "image": "https://kplese.github.io/felsh/catalog/gby0008.webp"
   },
   {
-   "package": "com.felsh.wf.gby0014",
-   "name": "GBY0014",
-   "image": "https://kplese.github.io/felsh/catalog/gby0014.webp"
-  },
-  {
-   "package": "com.felsh.wf.gby0015",
-   "name": "GBY0015",
-   "image": "https://kplese.github.io/felsh/catalog/gby0015.webp"
+   "package": "com.felsh.wf.cosylights",
+   "name": "Cozy Christmas Lights",
+   "image": "https://kplese.github.io/felsh/catalog/cosylights.webp"
   }
  ]
 }

@@ -18,9 +18,29 @@
    "image": "https://kplese.github.io/felsh/catalog/uglysweater.webp"
   },
   {
-   "package": "com.felsh.wf.candycanechristmas",
-   "name": "Candy Cane Christmas",
-   "image": "https://kplese.github.io/felsh/catalog/candycanechristmas.webp"
+   "package": "com.felsh.wf.gby0009",
+   "name": "GBY0009",
+   "image": "https://kplese.github.io/felsh/catalog/gby0009.webp"
+  },
+  {
+   "package": "com.felsh.wf.gby0002",
+   "name": "GBY0002",
+   "image": "https://kplese.github.io/felsh/catalog/gby0002.webp"
+  },
+  {
+   "package": "com.felsh.wf.nightowl",
+   "name": "Night Owl",
+   "image": "https://kplese.github.io/felsh/catalog/nightowl.webp"
+  },
+  {
+   "package": "com.felsh.wf.sprinkles",
+   "name": "Sprinkles",
+   "image": "https://kplese.github.io/felsh/catalog/sprinkles.webp"
+  },
+  {
+   "package": "com.felsh.wf.sunsetstripes",
+   "name": "Sunset Stripes",
+   "image": "https://kplese.github.io/felsh/catalog/sunsetstripes.webp"
   },
   {
    "package": "com.felsh.wf.expedition",
@@ -28,9 +48,19 @@
    "image": "https://kplese.github.io/felsh/catalog/expedition.webp"
   },
   {
-   "package": "com.felsh.wf.gby0009",
-   "name": "GBY0009",
-   "image": "https://kplese.github.io/felsh/catalog/gby0009.webp"
+   "package": "com.felsh.wf.gby0016",
+   "name": "GBY0016",
+   "image": "https://kplese.github.io/felsh/catalog/gby0016.webp"
+  },
+  {
+   "package": "com.felsh.wf.gby0015",
+   "name": "GBY0015",
+   "image": "https://kplese.github.io/felsh/catalog/gby0015.webp"
+  },
+  {
+   "package": "com.felsh.wf.gby0014",
+   "name": "GBY0014",
+   "image": "https://kplese.github.io/felsh/catalog/gby0014.webp"
   },
   {
    "package": "com.felsh.wf.gby0010",
@@ -66,11 +96,6 @@
    "package": "com.felsh.wf.ridgeline",
    "name": "Ridgeline",
    "image": "https://kplese.github.io/felsh/catalog/ridgeline.webp"
-  },
-  {
-   "package": "com.felsh.wf.sunsetstripes",
-   "name": "Sunset Stripes",
-   "image": "https://kplese.github.io/felsh/catalog/sunsetstripes.webp"
   },
   {
    "package": "com.felsh.wf.mixtape",
@@ -158,11 +183,6 @@
    "image": "https://kplese.github.io/felsh/catalog/lunar.webp"
   },
   {
-   "package": "com.felsh.wf.nightowl",
-   "name": "Night Owl",
-   "image": "https://kplese.github.io/felsh/catalog/nightowl.webp"
-  },
-  {
    "package": "com.felsh.wf.pulsegrid",
    "name": "Pulse Grid",
    "image": "https://kplese.github.io/felsh/catalog/pulsegrid.webp"
@@ -171,11 +191,6 @@
    "package": "com.felsh.wf.spacevoyage",
    "name": "Space Voyage",
    "image": "https://kplese.github.io/felsh/catalog/spacevoyage.webp"
-  },
-  {
-   "package": "com.felsh.wf.sprinkles",
-   "name": "Sprinkles",
-   "image": "https://kplese.github.io/felsh/catalog/sprinkles.webp"
   },
   {
    "package": "com.felsh.wf.tickring",
@@ -203,11 +218,6 @@
    "image": "https://kplese.github.io/felsh/catalog/gby0001.webp"
   },
   {
-   "package": "com.felsh.wf.gby0002",
-   "name": "GBY0002",
-   "image": "https://kplese.github.io/felsh/catalog/gby0002.webp"
-  },
-  {
    "package": "com.felsh.wf.facet",
    "name": "GBY0003",
    "image": "https://kplese.github.io/felsh/catalog/facet.webp"
@@ -233,14 +243,9 @@
    "image": "https://kplese.github.io/felsh/catalog/gby0008.webp"
   },
   {
-   "package": "com.felsh.wf.gby0014",
-   "name": "GBY0014",
-   "image": "https://kplese.github.io/felsh/catalog/gby0014.webp"
-  },
-  {
-   "package": "com.felsh.wf.gby0015",
-   "name": "GBY0015",
-   "image": "https://kplese.github.io/felsh/catalog/gby0015.webp"
+   "package": "com.felsh.wf.candycanechristmas",
+   "name": "Candy Cane Christmas",
+   "image": "https://kplese.github.io/felsh/catalog/candycanechristmas.webp"
   }
  ]
 }
