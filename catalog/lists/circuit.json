@@ -28,6 +28,11 @@
    "image": "https://kplese.github.io/felsh/catalog/expedition.webp"
   },
   {
+   "package": "com.felsh.wf.gby0017",
+   "name": "GBY0017",
+   "image": "https://kplese.github.io/felsh/catalog/gby0017.webp"
+  },
+  {
    "package": "com.felsh.wf.gby0015",
    "name": "GBY0015",
    "image": "https://kplese.github.io/felsh/catalog/gby0015.webp"
